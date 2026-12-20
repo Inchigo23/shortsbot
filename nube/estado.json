@@ -132,15 +132,15 @@
  "parrilla": [
   {
    "id": "g-2026-09-13-enderman-trucos",
-   "cuando": 1797728937.859163
+   "cuando": 1797748343.968534
   },
   {
    "id": "g-2026-09-19-ajolote-muerto",
-   "cuando": 1797732000.0
+   "cuando": 1797748343.968534
   },
   {
    "id": "g-2026-09-19-allay-duplicar",
-   "cuando": 1797742800.0
+   "cuando": 1797748343.968534
   },
   {
    "id": "g-2026-09-19-bruja-por-rayo",
@@ -148,11 +148,6 @@
   }
  ],
  "log": [
-  {
-   "t": 1792448773.359353,
-   "nivel": "aviso",
-   "msg": "Falta el secreto YOUTUBE_TOKEN en GitHub: no puedo subir ni leer estadísticas."
-  },
   {
    "t": 1792461208.8105536,
    "nivel": "aviso",
@@ -1147,9 +1142,14 @@
    "t": 1797728937.8591573,
    "nivel": "aviso",
    "msg": "Falta el secreto YOUTUBE_TOKEN en GitHub: no puedo subir ni leer estadísticas."
+  },
+  {
+   "t": 1797748343.9685261,
+   "nivel": "aviso",
+   "msg": "Falta el secreto YOUTUBE_TOKEN en GitHub: no puedo subir ni leer estadísticas."
   }
  ],
- "ultimo_ciclo": 1797728937.8591607,
+ "ultimo_ciclo": 1797748343.9685304,
  "ultima_estadistica": 0,
  "youtube_ok": false,
  "pausado": false,
